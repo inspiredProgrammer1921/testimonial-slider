@@ -35,6 +35,6 @@ function updateTestimonial() {
         idx = 0;
     }
     setTimeout(() => {
-        updateTestimonial();
+       updateTestimonial();
     }, 8000);
 }

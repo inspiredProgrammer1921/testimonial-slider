@@ -1,10 +1,12 @@
 body {
     margin: 0;
+    padding: 2rem;
     display: flex;
     justify-content: center;
     height: 100vh;
     align-items: center;
     font-family: cursive;
+    font-size: 16px;
 }
 
 .testimonial-container {
@@ -18,7 +20,12 @@ body {
     margin: 5px;
     color: white;
     position: relative;
+}
 
+.container {
+    width:80%;
+    max-width: 1200px;
+    margin: auto;
 }
 
 img {
@@ -28,10 +35,68 @@ img {
     position: absolute;
     left: 50%;
     transform: translateX(-50%);
-    top: -50px
+    top: -50px;
 }
 
 .username {
     font-size: 13px;
     font-weight: 100;
+}
+
+@media (max-width: 1024px) {
+    body {
+        font-size: 15px;
+        padding: 1.5rem;
+    }
+
+    .container {
+        width: 90%;
+        max-width: 900px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+}
+
+@media (max width: 768px) {
+    body {
+        font-size: 14px;
+        padding: 1rem;
+    }
+
+    .container {
+        width: 95%;
+        max-width: 700px;
+    }
+
+    .flex-row{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    button, input {
+        font-size: 0.95rem;
+        padding: 0.6em 1em;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 13px;
+        padding: 0.5rem;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    p {
+        font-size: 0.9rem;
+    }
 }
